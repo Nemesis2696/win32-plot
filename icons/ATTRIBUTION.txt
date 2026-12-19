@@ -1,0 +1,7 @@
+﻿Lucide icons (ISC License)
+https://lucide.dev/
+https://lucide.dev/license
+
+Source SVG in src/ (mouse, slash, rect).
+Runtime bitmaps for LoadImage: mouse.bmp, line.bmp (from slash.svg), rect.bmp
+Regenerate: cd ..\tmp\svg2png && node convert.js 64
